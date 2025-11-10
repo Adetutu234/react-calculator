@@ -107,7 +107,7 @@ const Homepage = () => {
                 className={`p-2 px-4 w-full rounded-lg font-bold text-2xl uppercase
                     ${button === 'del'
                       ? 'bg-cyan-300 text-slate-600 hover:bg-blue-300'
-                      : 'bg-gray-400  hover:bg-white hover:text-slate-800'}`}/>
+                      : 'bg-gray-200 text-slate-600  hover:bg-white hover:text-slate-800'}`}/>
                     ))}
                 <Button 
                 text='reset'
