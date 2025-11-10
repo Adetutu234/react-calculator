@@ -112,7 +112,7 @@ const Homepage = () => {
                 <Button 
                 text='reset'
                 onClick={()=>handleDisplay('reset')}
-                className={`p-2 px-4 w-full rounded-lg font-bold text-md uppercase col-span-2
+                className={`p-2 px-4 w-full rounded-lg font-bold text-lg uppercase col-span-2
                 ${theme === 1? 'bg-cyan-300 text-slate-600 hover:bg-blue-300 hover:text-white'
                 :theme === 2? 'text-slate-600 bg-cyan-300 hover:bg-cyan-500 hover:text-white'
                 :'text-white bg-purple-700 hover:bg-purple-500'}`}
@@ -120,7 +120,7 @@ const Homepage = () => {
                 <Button
                 text="="
                 onClick={()=>handleDisplay('=')}
-                className={`p-2 px-4 w-full text-center rounded-lg font-bold text-md col-span-2
+                className={`p-2 px-4 w-full text-center rounded-lg font-bold text-lg col-span-2
                 ${theme === 1? 'text-white bg-orange-600 hover:bg-orange-500'
                 :theme === 2? 'text-white bg-orange-500 hover:bg-orange-400'
                 :'text-white bg-purple-700 hover:bg-cyan-300'}`}
